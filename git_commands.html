@@ -1,0 +1,120 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Команди Git</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        .git-box {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: #fff;
+            border: 2px solid #5F050F;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .git-header {
+            background-color: #5F050F;
+            color: #fff;
+            padding: 15px 20px;
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .git-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .git-table th, .git-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+        .git-table th {
+            background-color: #f8f0f1;
+            color: #5F050F;
+        }
+        .git-cmd {
+            font-family: Consolas, monospace;
+            background-color: #f4f4f4;
+            color: #5F050F;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <a href="Ivashchenko_lb10_1.html">Про мене</a> |
+        <a href="Ivashchenko_lb10_2.html">Моє хобі</a> |
+        <a href="Ivashchenko_lb10_3.html">Програмування</a> |
+        <a href="git_commands.html">Git</a> |
+        <a href="register.html">Реєстрація</a>
+    </div>
+
+    <div class="git-box">
+        <div class="git-header">Основні команди Git</div>
+        <table class="git-table">
+            <tr>
+                <th>Команда</th>
+                <th>Призначення</th>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git init</span></td>
+                <td>Створення нового локального репозиторію Git у поточній папці</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git clone [url]</span></td>
+                <td>Клонування існуючого віддаленого репозиторію на комп'ютер</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git config --global user.name "[ім'я]"</span></td>
+                <td>Встановлення імені автора для всіх комітів</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git status</span></td>
+                <td>Перевірка стану файлів у робочій директорії та індексі</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git add .</span></td>
+                <td>Додавання всіх змінених та нових файлів до індексу (staging area)</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git commit -m "[повідомлення]"</span></td>
+                <td>Фіксація проіндексованих змін у локальній історії репозиторію</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git log</span></td>
+                <td>Перегляд журналу комітів для поточної гілки</td>
+            </tr>
+        </table>
+        <tr>
+                <td><span class="git-cmd">git branch [назва_гілки]</span></td>
+                <td>Створення нової гілки для розробки окремої функціональності</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git checkout [назва_гілки]</span></td>
+                <td>Перемикання на вказану гілку</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git merge [назва_гілки]</span></td>
+                <td>Злиття вказаної гілки з поточною активною гілкою</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git push origin [назва_гілки]</span></td>
+                <td>Відправлення локальних комітів у віддалений репозиторій (GitHub)</td>
+            </tr>
+            <tr>
+                <td><span class="git-cmd">git pull</span></td>
+                <td>Отримання та злиття останніх змін із віддаленого репозиторію</td>
+            </tr>
+    </div>
+
+    <footer>
+        © Всі права захищені.
+    </footer>
+
+</body>
+</html>
